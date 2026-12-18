@@ -1,0 +1,11 @@
+trip_id,pickup_zone,drop_zone,start_time,distance_km,fare,rating,cancelled
+101,Anna Nagar,T Nagar,2026-12-01 08:15,5,120,4,No
+102,Velachery,Adyar,2026-12-01 09:30,8,180,5,No
+103,T Nagar,Guindy,2026-12-01 10:00,3,90,3,No
+104,Adyar,Velachery,2026-12-01 11:45,0,100,2,No
+105,Guindy,Anna Nagar,2026-12-01 12:30,12,250,5,No
+106,T Nagar,Adyar,2026-12-01 13:15,6,150,4,No
+107,Anna Nagar,Velachery,2026-12-01 17:00,10,220,5,No
+108,Adyar,Guindy,2026-12-01 18:30,4,110,2,Yes
+109,Velachery,T Nagar,2026-12-01 19:15,7,160,4,No
+110,Guindy,Adyar,2026-12-01 20:00,9,190,3,No
