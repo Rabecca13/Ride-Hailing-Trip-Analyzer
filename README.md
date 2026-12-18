@@ -90,3 +90,14 @@ Add the original dataset source here before publishing the project.
 10. Project Status
 
 Development and testing are in progress.
+## Live Demo
+
+Streamlit App: https://ride-hailing-trip-analyzer-dfcbbodaldntr22977u59z.streamlit.app/
+
+## Deployment
+
+The project is deployed using Streamlit Community Cloud.
+
+## Dataset
+
+The project uses a 300-row sample dataset for demonstration and testing. The rows are repeated synthetic sample records, not 300 independent real-world trips.
