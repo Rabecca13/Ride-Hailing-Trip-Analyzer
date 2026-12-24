@@ -549,7 +549,8 @@ if uploaded_file is not None:
         else:
             st.warning("Please enter a question first.")
             st.subheader("Download Trip Analysis Report")
-      report = f"""
+
+    report = f"""
 # Ride-Hailing Trip Analyzer Report
 
 ## Dataset Summary
@@ -568,10 +569,9 @@ if uploaded_file is not None:
 {trips_by_zone.to_string(index=False)}
 """
 
-  st.download_button(
-          label="Download Markdown Report",
-          data=report,
-          file_name="ride_analysis_report.md",
-          mime="text/markdown"
-      )
-         
+    st.download_button(
+        label="Download Markdown Report",
+        data=report,
+        file_name="ride_analysis_report.md",
+        mime="text/markdown"
+    )
