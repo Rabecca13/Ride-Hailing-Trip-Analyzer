@@ -59,9 +59,9 @@ Responsible AI
 
 Project Links
 
-GitHub Repository: [Add your GitHub repository link]
+GitHub Repository: https://github.com/Rabecca13/my_ai_portfolio_44130362/
 
-Live Streamlit Application: [Add your Streamlit application link]
+Live Streamlit Application: https://myaiportfolio44130362-k2bstwrravft4qljbzsofh.streamlit.app/
 
 Conclusion
 
