@@ -549,7 +549,7 @@ if uploaded_file is not None:
         else:
             st.warning("Please enter a question first.")
             st.subheader("Download Trip Analysis Report")
-  report = f"""
+      report = f"""
 # Ride-Hailing Trip Analyzer Report
 
 ## Dataset Summary
