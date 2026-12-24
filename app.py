@@ -549,7 +549,6 @@ if uploaded_file is not None:
     report = f"""
 # Ride-Hailing Trip Analyzer Report
 
-report = f"""
 ## Dataset Summary
 - Total Trips: {len(data)}
 - Outlier Trips: {outlier_count}
