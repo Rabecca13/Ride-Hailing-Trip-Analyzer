@@ -282,7 +282,11 @@ st.write("Welcome to my Ride-Hailing Trip Analyzer project!")
 
 st.success("All libraries are connected successfully!")
 
-uploaded_file = st.file_uploader("Choose a CSV file", type=["csv"])
+uploaded_file = st.file_uploader(
+    "Choose a CSV file",
+    type=["csv"],
+    key="trip_csv_uploader_2"
+)
 
 if uploaded_file is not None:
     data = pd.read_csv(uploaded_file)
